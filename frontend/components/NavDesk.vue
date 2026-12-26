@@ -229,7 +229,7 @@ const { toggleTheme } = useTheme()
           >
             Seleccionar
           </button>
-          <a href="/panel/favorites" class="paragraph hover:text-hoverText1">Favoritos</a>
+          <a href="/panel/highlights" class="paragraph hover:text-hoverText1">Resaltados</a>
           <a href="/panel/notes" class="paragraph hover:text-hoverText1">Notas</a>
           <a href="/" class="paragraph hover:text-hoverText1">Página principal</a>
         </div>

@@ -21,7 +21,8 @@ export function useMenuFav(favorites) {
         menu.value = {
             visible: true,
             x: event.clientX - 70,
-            y: event.clientY - 70
+            y: event.clientY - 70,
+            item
         }
     }
 

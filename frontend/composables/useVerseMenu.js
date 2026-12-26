@@ -45,22 +45,26 @@ export function useVerseMenu(selectedVerses, resetSelection) {
     return [...list].sort((a, b) => a - b)
   }
 
-  const shareVerses = () => {
+  const shareVerses = async () => {
     const book = route.params.book
     const chapter = route.params.chapter
-    const verses = getSelectedVerses()
+    const selected = getSelectedVerses()
+    //const verses = getSelectedVerses()
 
-    if (!verses.length) return
+    if (!selected.length) return
 
     const bookName = booksMap[book] || book
-    const text = `${bookName} \n ${chapter}: ${verses.join(', ')}`
+    const text = `${bookName}\n${chapter}: ${verses.join(', ')}`
 
-    if (navigator.share) {
-      // web share API is supported
-      navigator.share({ text })
-    } else if (navigator.clipboard) {
-      navigator.clipboard.writeText(text)
-      alert("Copiado al portapapeles")
+    try {
+      if (navigator.share) {
+        await navigator.share({ text })
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(text)
+        alert("Copiado al portapapeles")
+      }
+    } catch (err) {
+      console.error("Error al compartir:", err)
     }
 
     closeMenu()
