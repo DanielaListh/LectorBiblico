@@ -63,7 +63,7 @@ async function scrapeBible() {
     }
 
     fs.writeFileSync(
-      `./server/data/bible/${book}.json`,
+      `./server/assets/bible/${book}.json`,
       JSON.stringify(chapters, null, 2)
     )
 
