@@ -31,7 +31,7 @@ const questions = [
   {
     title: "¿De dónde proviene el contenido bíblico?",
     description:
-      "El texto bíblico proviene de Midvash API, utilizando la versión Reina-Valera 1960 de forma gratuita."
+      "El texto bíblico proviene de Midvash API, utilizando la revisión Reina-Valera 1909 (RVR1909), que es de dominio público y puede usarse y compartirse libremente, incluso para generación de audio."
   },
   {
     title: "¿Funciona en dispositivos móviles?",
